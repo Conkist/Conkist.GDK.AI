@@ -21,6 +21,7 @@
     "ai.undream.llm": "3.0.3",
     "me.conkist.gdk.core": "0.1.0",
     "com.unity.nuget.newtonsoft-json": "3.2.2",
-    "com.unity.animation.rigging": "1.2.1"
+    "com.unity.animation.rigging": "1.2.1",
+    "jp.hadashikick.vcontainer": "1.19.0"
   }
 }
